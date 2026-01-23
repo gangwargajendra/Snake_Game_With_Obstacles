@@ -21,12 +21,6 @@ If available in the results folder, the training curves are shown here:
 
 If the image is missing, regenerate it by running:
 
-```bash
-python plotting_graphs.py
-```
-
-(Ensure `Leaf_Disease_Results/training_history.pkl` exists or re-run training.)
-
 ---
 
 ## Project Structure
@@ -42,19 +36,13 @@ python plotting_graphs.py
 
 ## Quick Start
 
-1. Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-2. Run the Flask app locally:
+1. Run the Flask app locally:
 
 ```bash
 python app.py
 ```
 
-3. Open a browser at `http://127.0.0.1:5000` and upload a tomato leaf image.
+2. Open a browser at `http://127.0.0.1:5000` and upload a tomato leaf image.
 
 ---
 
@@ -76,7 +64,7 @@ This project uses images from the Kaggle dataset linked above. Keep data licensi
 ---
 
 ## Repository
-Dummy repo (replace with your real GitHub link): https://github.com/your-username/your-repo-name
+GitHub Repository Link: [https://github.com/your-username/your-repo-name](https://github.com/gangwargajendra/Smart_Leaf_Disease_Detector)
 
 ---
 
