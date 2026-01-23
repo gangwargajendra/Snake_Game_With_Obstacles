@@ -64,7 +64,7 @@ This project uses images from the Kaggle dataset linked above. Keep data licensi
 ---
 
 ## Repository
-GitHub Repository Link: [https://github.com/your-username/your-repo-name](https://github.com/gangwargajendra/Smart_Leaf_Disease_Detector)
+GitHub Repository Link: https://github.com/gangwargajendra/Smart_Leaf_Disease_Detector
 
 ---
 
