@@ -1,71 +1,71 @@
-# 🍅 Tomato Leaf Disease Detection
+# 🐍 Pro Snake Game
 
-A compact, production-ready project that trains a CNN to classify tomato leaf images into 10 disease categories (plus healthy). Includes a training pipeline, evaluation scripts, and a small Flask app for uploading images and getting predictions.
-
-**Dataset**
-- Primary dataset: [Dataset of Tomato Leaves (Kaggle)](https://www.kaggle.com/datasets/sunilgautam/dataset-of-tomato-leaves)
-
----
-
-**Quick Results (from training log)**
-- Training accuracy: 93.91%
-- Best validation accuracy: 92.52% (epoch 27)
-- Test accuracy: 92.79%
+Welcome to **Pro Snake Game** – a modern, feature-rich twist on the classic Snake game!  
+Guide your snake, eat food, dodge tricky obstacles, and aim for the highest score.  
+Built with Python’s `turtle` graphics, this project is perfect for learning, playing, and expanding your coding skills.
 
 ---
 
-**Training Curves**
-If available in the results folder, the training curves are shown here:
+## ✨ Features
 
-![Training Curves](Leaf_Disease_Results/training_curves.png)
-
-If the image is missing, regenerate it by running:
-
----
-
-## Project Structure
-
-- [app.py](app.py) — Flask web app for single-image upload and prediction
-- [Leaf_disease_classifier.py](Leaf_disease_classifier.py) — training script (builds model, trains, saves results)
-- [testing.py](testing.py) — evaluation script for the test split and per-class accuracy
-- [plotting_graphs.py](plotting_graphs.py) — regenerate training curves from saved history
-- [templates/index.html](templates/index.html) — simple web UI template
-- [Leaf_Disease_Results](Leaf_Disease_Results/) — model and result artifacts (model files, labels, logs)
+- **Classic Snake Gameplay**: Easy to play, hard to master!
+- **Obstacles**: Navigate around challenging barriers for an extra layer of fun.
+- **Scoreboard**: Keep track of your high scores.
+- **Colorful Graphics**: Enjoy a vibrant, retro-inspired look.
+- **Modular Code**: Clean, well-organized Python files for easy understanding and extension.
 
 ---
 
-## Quick Start
+## 🚀 Getting Started
 
-1. Run the Flask app locally:
+### Prerequisites
 
-```bash
-python app.py
+- Python 3.x  
+- The `turtle` module (usually included with Python)
+
+### Installation
+
+1. **Clone the repository:**
+    ```bash
+    git clone https://github.com/yourusername/ProSnakeGame.git
+    cd ProSnakeGame
+    ```
+
+2. **Run the game:**
+    ```bash
+    python Pro_SnakeGame.py
+    ```
+
+---
+
+## 🎮 How to Play
+
+- **Arrow Keys**: Control the snake’s direction (Up, Down, Left, Right)
+- **Eat Food**: Grow longer and increase your score
+- **Avoid Obstacles**: Hitting one ends the game!
+- **Don’t Hit the Walls or Yourself**: Classic snake rules apply
+
+---
+
+## 🗂️ Project Structure
+
+```
+Snake_With_Obstacles/
+│
+├── Pro_SnakeGame.py   # Main game loop
+├── snake.py           # Snake logic
+├── food.py            # Food logic
+├── obstacle.py        # Obstacles logic
+├── interface.png      # Screenshot
+└── scoreboard.py      # Scoreboard display
 ```
 
-2. Open a browser at `http://127.0.0.1:5000` and upload a tomato leaf image.
+---
+
+## 🌟 Screenshots
+
+![User Interface](interface.png)
 
 ---
 
-## Notes & Tips
-- The training pipeline includes a `Rescaling(1./255)` layer. Do not manually divide images by 255 in the Flask app when the model already performs rescaling.
-- During inference the model is called with `training=False` to ensure data-augmentation layers are disabled.
-- Models saved with the legacy HDF5 format (`.h5`) are present; the native Keras format (`.keras`) is recommended for future saves.
-
----
-
-## Example Results
-Captured from the training log included in `Leaf_Disease_Results/terminal.txt`.
-
----
-
-## License & Attribution
-This project uses images from the Kaggle dataset linked above. Keep data licensing terms in mind when publishing.
-
----
-
-## Repository
-GitHub Repository Link: https://github.com/gangwargajendra/Smart_Leaf_Disease_Detector
-
----
-
-Made with ❤️ — happy model-building!
+Made with ❤️ using Python
